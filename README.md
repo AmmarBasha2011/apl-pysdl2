@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة pysdl2 للغة APL
 
 مكتبة SDL2. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sdl2`.
